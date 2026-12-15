@@ -2,6 +2,13 @@
 
 All notable changes to openSX70 are documented here.
 
+## [0.0.8.1] - 2026-12-15
+
+### Fixed
+
+- **Site builds use the patched `addressable` 2.10.0 release.** It fixes the URI parsing and template slowdown issues reported against 2.9.x.
+- A test now fails if the lockfile ever drops back to a vulnerable `addressable` version.
+
 ## [0.0.8.0] - 2026-11-20
 
 ### Changed
